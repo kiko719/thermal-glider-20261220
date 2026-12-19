@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>THERMAL — Ride the Rising Air</title>
+<style>
+  html,body{margin:0;height:100%;background:#0b1626;overflow:hidden;font-family:Georgia,serif}
+  #sky{display:block;width:100vw;height:100vh}
+  #help{position:fixed;left:14px;bottom:12px;color:#ffe9bd;background:rgba(8,18,32,.55);
+    border:1px solid rgba(255,214,140,.45);border-radius:10px;padding:7px 11px;font-size:13px;
+    letter-spacing:.04em;pointer-events:none}
+</style>
+</head>
+<body>
+<canvas id="sky" width="1280" height="720"></canvas>
+<div id="help">← → bank &nbsp;·&nbsp; ↑ ↓ pitch &nbsp;·&nbsp; mouse steers &nbsp;·&nbsp; Shift dive-brake &nbsp;·&nbsp; R restart &nbsp;·&nbsp; no engine — ride the gold thermals</div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
