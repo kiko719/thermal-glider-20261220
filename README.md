@@ -1,8 +1,8 @@
 # THERMAL — Ride the Rising Air
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-best--flight--game-ffc44d)](https://make.fun/bounty/best-flight-game-20261219-1200)
-[![license](https://img.shields.io/badge/license-MIT-8fe388)](LICENSE)
-[![play](https://img.shields.io/badge/play-static%20HTML5-6f9fc4)](game/index.html)
+[![make.fun · best-flight-game-20261219-1200](https://make.fun/badge/best-flight-game-20261219-1200.svg)](https://make.fun/bounty/best-flight-game-20261219-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261219-1200/kiko719/thermal-glider-20261220/rank.svg)](https://make.fun/bounty/best-flight-game-20261219-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261219-1200/kiko719/thermal-glider-20261220/reward.svg)](https://make.fun/bounty/best-flight-game-20261219-1200?utm_source=github&utm_medium=readme&utm_campaign=best-flight-game-20261219-1200)
 
 A complete flight game with **no engine**. You fly a glider over a sun-baked
 valley of patchwork fields, a river, villages and a coast. Height is money,
